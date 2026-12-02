@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dangson92.github.io/qua-tang-phong-thuy/sitemap.xml
